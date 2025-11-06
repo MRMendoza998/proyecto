@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veterinaria Patitas Felices | Perros, Cachorros y Gatos</title>
+  <style>
+    form {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      width: 90%;
+      max-width: 500px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1em;
+    }
+
+    textarea {
+      resize: none;
+      height: 100px;
+    }
+
+    .submit-btn {
+      display: block;
+      width: 100%;
+      background: #007bff;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      margin-top: 20px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .submit-btn:hover,
+    .submit-btn:active {
+      background: #0056b3;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fefefe;
+      color: #333;
+    }
+
+    header {
+      background-color: #6ec1e4;
+      color: white;
+      text-align: center;
+      padding: 30px 10px;
+    }
+
+    nav {
+      background-color: #4ca3c7;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .section-bg {
+      background-color: #f2f9fc;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+      margin-bottom: 40px;
+    }
+
+    footer {
+      background-color: #4ca3c7;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1568572933382-74d440642117');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 2em; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Encabezado principal -->
+  <header>
+    <h1>Veterinaria Patitas Felices 🐾</h1>
+    <p>Tu clínica de confianza para perros, cachorros y gatos</p>
+  </header>
+
+  <!-- Navegación -->
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#perros">Perros</a>
+    <a href="#cachorros">Cachorros</a>
+    <a href="#gatos">Gatos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- Sección de inicio -->
+  <section id="inicio" class="hero">
+    <h1>Cuidamos a tus mejores amigos</h1>
+    <p>Atención médica y cariño para perros y gatos</p>
+  </section>
+
+  <!-- Sección de Perros -->
+  <section id="perros" class="section-bg">
+    <h2>🐶 Cuidado de Perros</h2>
+    <p>En Patitas Felices entendemos que tu perro es parte de tu familia. Ofrecemos chequeos médicos, vacunación, desparasitación, cirugía menor, estética y asesoramiento nutricional personalizado para perros adultos.</p>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16" alt="Perro feliz en revisión veterinaria">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZyegJ3ieAY4Oj_J78NO4vUB0lM-JS7dRJ9g&s" alt="Veterinario revisando a un perro">
+      <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6" alt="Perro corriendo en el parque">
+    </div>
+  </section>
+
+  <!-- Sección de Cachorros -->
+  <section id="cachorros" class="section-bg">
+    <h2>🐕‍🦺 Cuidado de Cachorros</h2>
+    <p>Desde sus primeras vacunas hasta su socialización, en Patitas Felices acompañamos cada etapa del crecimiento de tu cachorro. Ofrecemos consultas pediátricas, desparasitación, consejos de entrenamiento y orientación alimenticia.</p>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97" alt="Cachorro en la veterinaria">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB0Ti_awhMwirnBK2fgLwCqBD9V_HMHGwyCg&s" alt="Cachorro jugando">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHPf6DjdlMuHjkwJUBUl7npZ0x0b9wYCuPhA&s" alt="Cachorro recibiendo caricias">
+    </div>
+  </section>
+
+  <!-- Sección de Gatos -->
+  <section id="gatos" class="section-bg">
+    <h2>🐱 Cuidado de Gatos</h2>
+    <p>Los gatos requieren cuidados específicos. En nuestra clínica ofrecemos medicina felina avanzada, chequeos regulares, control de peso, vacunación, cirugía y asesoramiento para una convivencia sana y feliz.</p>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006" alt="Gato en revisión veterinaria">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMGqEH4IKmBl9ZMELAWSSSsqjnPCC2UGYR5w&s" alt="Gato descansando">
+      <img src="data:image/jpeg;base64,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" alt="Gato recibiendo caricias">
+    </div>
+  </section>
+
+  <!-- Sección de contacto -->
+  <section id="contacto">
+    <h2>📩 Contáctanos</h2>
+    <p style="text-align:center;">📍 Calle Patitas #123, Ciudad Animal  
+      <br>📞 (555) 123-4567  
+      <br>✉️ contacto@patitasfelices.com</p>
+
+      <form id="formulario-servicio" action="https://formspree.io/f/xnnogeqz" method="POST">
+        <label for="nombre">correo electronico:</label>
+        <input type="email" id="correo" name="correo" required>
+
+        <label for="correo">nombre completo:</label>
+        <input type="text" id="correo" name="correo" required
+
+        <label for="dispositivo">selecione una opcion:</label>
+        <select id="dispositivo" name="dispositivo" required>
+          <option value="Agendar una cita" >Agendar una cita:</option>
+          <option value="Más informacion" >que mascota esta disponibles:</option>
+          <option value="Que día es la cita" >Algunas mascotas disponibles:</option>
+        </select>
+        <label for="descripcion">Que animal quieres tener:</label>
+        <textarea id="descripcion" name="descripcion" required></textarea>
+
+         <button type="submit" class="submit-btn">Enviar solicitud</button>
+
+      </form>
+   
+  </section>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>&copy; 2025 Veterinaria Patitas Felices | Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
